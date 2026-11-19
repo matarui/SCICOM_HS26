@@ -37,7 +37,7 @@ Sessions take place Thursdays, 8.15-9.45, Biozentrum, Hörsaal U1.131.
 | 5 | 29.10.2026 | Science communication in practice | Mata | [pdf](presentations/SCICOM_session5.pdf)  |  |
 | 6 | 05.11.2026 | Why do we visualize? | Hil/Lachenmeier | [pdf](presentations/SCICOM_session6.pdf)  | |
 | 7 | 12.11.2026 | Structured content | Hil/Lachenmeier | [pdf](presentations/SCICOM_session7.pdf) | A |
-| 8 | 19.11.2026 | Content dimensions and categorization | Hil/Lachenmeier | | B |
+| 8 | 19.11.2026 | Content dimensions and categorization | Hil/Lachenmeier |[pdf](presentations/SCICOM_session8.pdf) [xls](presentations/scicomB_Vorlage_Kantone.xls)| B |
 | 9 | 26.11.2026 | The identity of a dot | Hil/Lachenmeier | | C |
 |10 | 03.12.2026 | Networks and relationships | Hil/Lachenmeier | | D |
 |11 | 10.12.2026 | Visual language and cultural context & Areas and hierachies | Hil/Lachenmeier | | E |
